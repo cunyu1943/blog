@@ -7,7 +7,7 @@ import { RSSOptions, RssPlugin } from 'vitepress-plugin-rss'
 // import { pagefindPlugin } from 'vitepress-plugin-pagefind'
 import { GitChangelog, GitChangelogMarkdownSection, } from '@nolebase/vitepress-plugin-git-changelog/vite'
 import { SponsorPlugin } from 'vitepress-plugin-sponsor'
-import { readmorePlugin, readmoreMarkdownPlugin } from '../../../vitepress-plugin-readmore'
+import { readmorePlugin, readmoreMarkdownPlugin } from 'vitepress-plugin-readmore'
 
 const baseRepo = '/blog/'
 const baseUrl = 'https://cunyu1943.github.io/'
