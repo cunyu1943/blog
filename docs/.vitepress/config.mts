@@ -69,6 +69,7 @@ export default defineConfig({
         qrcode: 'https://i.imgur.com/zCa0i5E.jpeg',
         selector: '.vp-doc',
         height: 'auto',
+        allowMobile: true,
         excludes: {
           strExp: ['/', '/daily-share', '/hot-picks', '/resource-share'],
         },
