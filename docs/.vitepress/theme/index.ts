@@ -18,6 +18,7 @@ import '@nolebase/vitepress-plugin-git-changelog/client/style.css'
 import notice from "./components/notice.vue";
 import DocBefore from "./components/DocBefore.vue";
 import { h } from 'vue' // h函数
+import { ReadmorePlugin } from 'vitepress-plugin-readmore/client'
 
 export default {
     extends: DefaultTheme,
@@ -38,6 +39,7 @@ export default {
         app.component('HomeUnderline', HomeUnderline),
             app.component('DataPanel', DataPanel),
             app.component('ArticleMetadata', ArticleMetadata),
-            app.use(NolebaseGitChangelogPlugin)
+            app.use(NolebaseGitChangelogPlugin),
+            app.use(ReadmorePlugin)
     }
 }

@@ -14,6 +14,9 @@ importers:
       vitepress-plugin-announcement:
         specifier: ^0.1.9
         version: 0.1.9(vitepress@1.6.4(@algolia/client-search@5.56.0)(@types/node@22.20.1)(less@4.6.7)(postcss@8.5.19)(sass-embedded@1.100.0)(sass@1.100.0)(search-insights@2.17.3)(typescript@7.0.2))
+      vitepress-plugin-readmore:
+        specifier: ^1.0.0
+        version: 1.0.0(vitepress@1.6.4(@algolia/client-search@5.56.0)(@types/node@22.20.1)(less@4.6.7)(postcss@8.5.19)(sass-embedded@1.100.0)(sass@1.100.0)(search-insights@2.17.3)(typescript@7.0.2))(vue@3.5.40(typescript@7.0.2))
       vitepress-plugin-rss:
         specifier: ^0.4.4
         version: 0.4.4(vitepress@1.6.4(@algolia/client-search@5.56.0)(@types/node@22.20.1)(less@4.6.7)(postcss@8.5.19)(sass-embedded@1.100.0)(sass@1.100.0)(search-insights@2.17.3)(typescript@7.0.2))
@@ -1744,6 +1747,13 @@ packages:
       vite:
         optional: true
 
+  vitepress-plugin-readmore@1.0.0:
+    resolution: {integrity: sha512-TiIb+asqPSsEUpP8USFCfuF79YqYskbz7NgGhzWukodUNtM3Cow097BPHfz7XelBA/U5RrVgaQz6UJKv4JnfmA==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      vitepress: ^1.0.0 || ^2.0.0-alpha.0
+      vue: ^3.0.0
+
   vitepress-plugin-rss@0.4.4:
     resolution: {integrity: sha512-+yO2kQvu7lGvvwIkRLQG4QEiYHQ0oBFL8WZQrbzIH8V5X6XkD6o/SJcu8DZQTDGZqXSb8SCgEOm5b7jmLTgKQA==}
     peerDependencies:
@@ -3360,6 +3370,11 @@ snapshots:
       '@iconify/utils': 3.1.4
     optionalDependencies:
       vite: 5.4.21(@types/node@22.20.1)(less@4.6.7)(sass-embedded@1.100.0)(sass@1.100.0)
+
+  vitepress-plugin-readmore@1.0.0(vitepress@1.6.4(@algolia/client-search@5.56.0)(@types/node@22.20.1)(less@4.6.7)(postcss@8.5.19)(sass-embedded@1.100.0)(sass@1.100.0)(search-insights@2.17.3)(typescript@7.0.2))(vue@3.5.40(typescript@7.0.2)):
+    dependencies:
+      vitepress: 1.6.4(@algolia/client-search@5.56.0)(@types/node@22.20.1)(less@4.6.7)(postcss@8.5.19)(sass-embedded@1.100.0)(sass@1.100.0)(search-insights@2.17.3)(typescript@7.0.2)
+      vue: 3.5.40(typescript@7.0.2)
 
   vitepress-plugin-rss@0.4.4(vitepress@1.6.4(@algolia/client-search@5.56.0)(@types/node@22.20.1)(less@4.6.7)(postcss@8.5.19)(sass-embedded@1.100.0)(sass@1.100.0)(search-insights@2.17.3)(typescript@7.0.2)):
     dependencies:
